@@ -326,11 +326,11 @@ class JobApplicationView(APIView):
                 status=403
             )
 
-        if job.status != 'OPEN':
-            return Response(
-                {"message": "Job is not active"},
-                status=400
-            )
+        if job.status.strip().upper() != 'OPEN':
+             return Response(
+           {"message": "Job is not active"},
+        status=400
+    )
 
         if Application.objects.filter(
             job=job,
