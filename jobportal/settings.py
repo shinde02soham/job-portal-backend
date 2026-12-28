@@ -181,6 +181,7 @@ CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
     "https://jobportal-frontend-production-6aae94ba.up.railway.app",
+    "https://jobportalbysoham.up.railway.app",
 ]
 
 
